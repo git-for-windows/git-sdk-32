@@ -1,8 +1,8 @@
 %NAME%
-mingw-w64-i686-curl-openssl-alternate
+mingw-w64-i686-curl-winssl
 
 %VERSION%
-8.23.0-2
+8.23.0-3
 
 %BASE%
 mingw-w64-curl
@@ -17,16 +17,19 @@ https://curl.se/
 any
 
 %BUILDDATE%
-1793967012
+1795470046
 
 %INSTALLDATE%
-1794044218
+1795526147
 
 %PACKAGER%
 Johannes Schindelin <johannes.schindelin@gmx.de>
 
 %SIZE%
-1298604
+2660601
+
+%REASON%
+1
 
 %LICENSE%
 spdx:MIT
@@ -35,22 +38,22 @@ spdx:MIT
 sha256
 pgp
 
-%REPLACES%
-mingw-w64-i686-curl
-
 %DEPENDS%
-mingw-w64-i686-gcc-libs
+mingw-w64-i686-cc-libs
 mingw-w64-i686-c-ares
 mingw-w64-i686-brotli
 mingw-w64-i686-libidn2
 mingw-w64-i686-libpsl
 mingw-w64-i686-zlib
 mingw-w64-i686-zstd
-mingw-w64-i686-ca-certificates
-mingw-w64-i686-libssh2
-mingw-w64-i686-openssl
-mingw-w64-i686-nghttp2
-mingw-w64-i686-curl-winssl
+mingw-w64-i686-libssh2-wincng
+
+%CONFLICTS%
+mingw-w64-i686-curl
+mingw-w64-i686-curl-gnutls
+
+%PROVIDES%
+mingw-w64-i686-curl
 
 %XDATA%
 pkgtype=split

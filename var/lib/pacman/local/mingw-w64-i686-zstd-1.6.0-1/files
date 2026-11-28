@@ -13,8 +13,11 @@ mingw32/lib/cmake/
 mingw32/lib/cmake/zstd/
 mingw32/lib/cmake/zstd/zstdConfig.cmake
 mingw32/lib/cmake/zstd/zstdConfigVersion.cmake
-mingw32/lib/cmake/zstd/zstdTargets-release.cmake
 mingw32/lib/cmake/zstd/zstdTargets.cmake
+mingw32/lib/cmake/zstd/zstdTargets_shared-release.cmake
+mingw32/lib/cmake/zstd/zstdTargets_shared.cmake
+mingw32/lib/cmake/zstd/zstdTargets_static-release.cmake
+mingw32/lib/cmake/zstd/zstdTargets_static.cmake
 mingw32/lib/libzstd.a
 mingw32/lib/libzstd.dll.a
 mingw32/lib/pkgconfig/

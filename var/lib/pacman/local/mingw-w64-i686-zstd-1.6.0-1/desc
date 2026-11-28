@@ -2,7 +2,7 @@
 mingw-w64-i686-zstd
 
 %VERSION%
-1.5.7-2
+1.6.0-1
 
 %BASE%
 mingw-w64-zstd
@@ -17,16 +17,16 @@ https://facebook.github.io/zstd/
 any
 
 %BUILDDATE%
-1777662941
+1795536518
 
 %INSTALLDATE%
-1777875056
+1795864839
 
 %PACKAGER%
-CI (msys2/msys2-autobuild/actions/runs/25228967898/job/73979494007)
+CI (https://github.com/msys2/msys2-autobuild/actions/runs/45433389109/job/138584543672)
 
 %SIZE%
-3787805
+3033421
 
 %REASON%
 1

@@ -2,7 +2,7 @@
 mingw-w64-i686-expat
 
 %VERSION%
-2.10.0-1
+2.11.0-1
 
 %BASE%
 mingw-w64-expat
@@ -17,16 +17,16 @@ https://libexpat.github.io/
 any
 
 %BUILDDATE%
-1793655829
+1795469650
 
 %INSTALLDATE%
-1793788014
+1795864839
 
 %PACKAGER%
-CI (https://github.com/msys2/msys2-autobuild/actions/runs/41530756587/job/125570006306)
+CI (https://github.com/msys2/msys2-autobuild/actions/runs/45270752419/job/138029601723)
 
 %SIZE%
-872611
+902295
 
 %LICENSE%
 spdx:MIT

@@ -9,8 +9,7 @@ mingw32/include/_mingw_dxhelper.h
 mingw32/include/_mingw_locale.h
 mingw32/include/_mingw_mac.h
 mingw32/include/_mingw_off_t.h
-mingw32/include/_mingw_secapi.h
-mingw32/include/_mingw_stat64.h
+mingw32/include/_mingw_process.h
 mingw32/include/_mingw_stdarg.h
 mingw32/include/_mingw_unicode.h
 mingw32/include/_timeval.h
@@ -573,6 +572,8 @@ mingw32/include/dxgiformat.h
 mingw32/include/dxgiformat.idl
 mingw32/include/dxgitype.h
 mingw32/include/dxgitype.idl
+mingw32/include/dxprogrammablecapture.h
+mingw32/include/dxprogrammablecapture.idl
 mingw32/include/dxtmpl.h
 mingw32/include/dxva.h
 mingw32/include/dxva2api.h
@@ -741,7 +742,6 @@ mingw32/include/httprequest.idl
 mingw32/include/httprequestid.h
 mingw32/include/hvsocket.h
 mingw32/include/i_cryptasn1tls.h
-mingw32/include/ia64reg.h
 mingw32/include/iaccess.h
 mingw32/include/iadmext.h
 mingw32/include/iadmw.h
@@ -838,7 +838,6 @@ mingw32/include/ksproxy.h
 mingw32/include/ksuuids.h
 mingw32/include/ktmtypes.h
 mingw32/include/ktmw32.h
-mingw32/include/kxia64.h
 mingw32/include/l2cmn.h
 mingw32/include/libgen.h
 mingw32/include/libloaderapi.h

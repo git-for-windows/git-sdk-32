@@ -2,7 +2,7 @@
 mingw-w64-i686-git-credential-wincred
 
 %VERSION%
-2.56.1.1-2
+2.56.1.2-1
 
 %BASE%
 mingw-w64-git
@@ -17,16 +17,16 @@ https://gitforwindows.org/
 any
 
 %BUILDDATE%
-1794488289
+1796057665
 
 %INSTALLDATE%
-1794565833
+1796156826
 
 %PACKAGER%
 Johannes Schindelin <johannes.schindelin@gmx.de>
 
 %SIZE%
-57238
+67784
 
 %REASON%
 1
@@ -39,7 +39,7 @@ sha256
 pgp
 
 %DEPENDS%
-mingw-w64-i686-git=2.56.1.1
+mingw-w64-i686-git=2.56.1.2
 
 %XDATA%
 pkgtype=split

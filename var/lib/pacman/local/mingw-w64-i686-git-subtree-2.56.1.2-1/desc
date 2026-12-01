@@ -1,14 +1,14 @@
 %NAME%
-mingw-w64-i686-git
+mingw-w64-i686-git-subtree
 
 %VERSION%
-2.56.1.1-2
+2.56.1.2-1
 
 %BASE%
 mingw-w64-git
 
 %DESC%
-The fast distributed version control system (mingw-w64)
+Subtree support for Git (mingw-w64)
 
 %URL%
 https://gitforwindows.org/
@@ -17,16 +17,19 @@ https://gitforwindows.org/
 any
 
 %BUILDDATE%
-1794488289
+1796057665
 
 %INSTALLDATE%
-1794565833
+1796156827
 
 %PACKAGER%
 Johannes Schindelin <johannes.schindelin@gmx.de>
 
 %SIZE%
-45809773
+25817
+
+%REASON%
+1
 
 %LICENSE%
 GPL2
@@ -36,11 +39,7 @@ sha256
 pgp
 
 %DEPENDS%
-mingw-w64-i686-curl
-mingw-w64-i686-ca-certificates
-mingw-w64-i686-expat>=2.0
-mingw-w64-i686-pcre2
-nano
+mingw-w64-i686-git=2.56.1.2
 
 %XDATA%
 pkgtype=split

@@ -2,7 +2,7 @@
 mingw-w64-i686-ca-certificates
 
 %VERSION%
-20261123-1
+20261123-2
 
 %BASE%
 mingw-w64-ca-certificates
@@ -17,16 +17,16 @@ https://www.mozilla.org/en-US/about/governance/policies/security-group/certs/
 any
 
 %BUILDDATE%
-1795659215
+1796131088
 
 %INSTALLDATE%
-1795864838
+1796261816
 
 %PACKAGER%
-CI (https://github.com/msys2/msys2-autobuild/actions/runs/45740858887/job/139645223898)
+CI (https://github.com/msys2/msys2-autobuild/actions/runs/46654681369/job/142667842118)
 
 %SIZE%
-1071580
+1066286
 
 %REASON%
 1

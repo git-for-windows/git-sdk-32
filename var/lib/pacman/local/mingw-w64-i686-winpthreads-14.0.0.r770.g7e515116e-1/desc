@@ -1,8 +1,8 @@
 %NAME%
-mingw-w64-i686-libwinpthread
+mingw-w64-i686-winpthreads
 
 %VERSION%
-14.0.0.r757.g7dceb7d77-1
+14.0.0.r770.g7e515116e-1
 
 %BASE%
 mingw-w64-winpthreads
@@ -17,16 +17,16 @@ https://www.mingw-w64.org/
 any
 
 %BUILDDATE%
-1795985440
+1796143312
 
 %INSTALLDATE%
-1796043358
+1796261820
 
 %PACKAGER%
-CI (https://github.com/msys2/msys2-autobuild/actions/runs/46307905863/job/141487393305)
+CI (https://github.com/msys2/msys2-autobuild/actions/runs/46691972399/job/142801558236)
 
 %SIZE%
-91552
+486308
 
 %GROUPS%
 mingw-w64-i686-toolchain
@@ -39,13 +39,17 @@ sha256
 pgp
 
 %REPLACES%
-mingw-w64-i686-libwinpthread-git
+mingw-w64-i686-winpthreads-git
+
+%DEPENDS%
+mingw-w64-i686-crt
+mingw-w64-i686-libwinpthread=14.0.0.r770.g7e515116e
 
 %CONFLICTS%
-mingw-w64-i686-libwinpthread-git
+mingw-w64-i686-winpthreads-git
 
 %PROVIDES%
-mingw-w64-i686-libwinpthread-git
+mingw-w64-i686-winpthreads-git
 
 %XDATA%
 pkgtype=split

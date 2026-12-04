@@ -2,7 +2,7 @@
 mingw-w64-i686-git
 
 %VERSION%
-2.56.1.2-1
+2.98.0.rc0.windows.1-1
 
 %BASE%
 mingw-w64-git
@@ -17,16 +17,16 @@ https://gitforwindows.org/
 any
 
 %BUILDDATE%
-1796057665
+1796311187
 
 %INSTALLDATE%
-1796156826
+1796356544
 
 %PACKAGER%
 Johannes Schindelin <johannes.schindelin@gmx.de>
 
 %SIZE%
-46029896
+46279249
 
 %LICENSE%
 GPL2

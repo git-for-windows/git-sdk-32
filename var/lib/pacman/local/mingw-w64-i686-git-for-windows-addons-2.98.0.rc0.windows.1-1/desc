@@ -2,7 +2,7 @@
 mingw-w64-i686-git-for-windows-addons
 
 %VERSION%
-2.56.1.2-1
+2.98.0.rc0.windows.1-1
 
 %BASE%
 mingw-w64-git
@@ -17,16 +17,16 @@ https://gitforwindows.org/
 any
 
 %BUILDDATE%
-1796057665
+1796311187
 
 %INSTALLDATE%
-1796156827
+1796356544
 
 %PACKAGER%
 Johannes Schindelin <johannes.schindelin@gmx.de>
 
 %SIZE%
-964904
+975656
 
 %LICENSE%
 GPL2
@@ -36,7 +36,7 @@ sha256
 pgp
 
 %DEPENDS%
-mingw-w64-i686-git=2.56.1.2
+mingw-w64-i686-git=2.98.0.rc0.windows.1
 mingw-w64-i686-git-subtree
 mingw-w64-i686-git-credential-wincred
 

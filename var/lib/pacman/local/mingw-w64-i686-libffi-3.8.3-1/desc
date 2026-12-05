@@ -2,7 +2,7 @@
 mingw-w64-i686-libffi
 
 %VERSION%
-3.8.2-1
+3.8.3-1
 
 %BASE%
 mingw-w64-libffi
@@ -17,16 +17,16 @@ https://sourceware.org/libffi
 any
 
 %BUILDDATE%
-1795697303
+1796402287
 
 %INSTALLDATE%
-1795864838
+1796470263
 
 %PACKAGER%
-CI (https://github.com/msys2/msys2-autobuild/actions/runs/45822894397/job/139919452391)
+CI (https://github.com/msys2/msys2-autobuild/actions/runs/47377430423/job/145196145801)
 
 %SIZE%
-159621
+162818
 
 %REASON%
 1

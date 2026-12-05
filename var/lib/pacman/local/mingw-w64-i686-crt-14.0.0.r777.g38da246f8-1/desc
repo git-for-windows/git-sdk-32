@@ -2,7 +2,7 @@
 mingw-w64-i686-crt
 
 %VERSION%
-14.0.0.r770.g7e515116e-1
+14.0.0.r777.g38da246f8-1
 
 %BASE%
 mingw-w64-crt
@@ -17,13 +17,13 @@ https://www.mingw-w64.org/
 any
 
 %BUILDDATE%
-1796142886
+1796301575
 
 %INSTALLDATE%
-1796261820
+1796470263
 
 %PACKAGER%
-CI (https://github.com/msys2/msys2-autobuild/actions/runs/46691972399/job/142801558236)
+CI (https://github.com/msys2/msys2-autobuild/actions/runs/47107213413/job/144256103629)
 
 %SIZE%
 119668135
@@ -48,7 +48,7 @@ mingw-w64-i686-headers
 mingw-w64-i686-crt-git
 
 %PROVIDES%
-mingw-w64-i686-crt-git=14.0.0.r770.g7e515116e
+mingw-w64-i686-crt-git=14.0.0.r777.g38da246f8
 
 %XDATA%
 pkgtype=pkg

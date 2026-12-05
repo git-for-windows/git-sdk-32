@@ -2,7 +2,7 @@
 mingw-w64-i686-xz
 
 %VERSION%
-5.8.4-1
+5.8.5-1
 
 %BASE%
 mingw-w64-xz
@@ -17,16 +17,16 @@ https://tukaani.org/xz
 any
 
 %BUILDDATE%
-1788978791
+1796348247
 
 %INSTALLDATE%
-1789026772
+1796470263
 
 %PACKAGER%
-CI (https://github.com/msys2/msys2-autobuild/actions/runs/34389532584/job/102594147237)
+CI (https://github.com/msys2/msys2-autobuild/actions/runs/47244341234/job/144743538426)
 
 %SIZE%
-1936331
+1943043
 
 %REASON%
 1

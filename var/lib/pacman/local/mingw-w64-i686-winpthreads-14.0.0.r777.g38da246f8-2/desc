@@ -2,7 +2,7 @@
 mingw-w64-i686-winpthreads
 
 %VERSION%
-14.0.0.r777.g38da246f8-1
+14.0.0.r777.g38da246f8-2
 
 %BASE%
 mingw-w64-winpthreads
@@ -17,13 +17,13 @@ https://www.mingw-w64.org/
 any
 
 %BUILDDATE%
-1796301977
+1796635738
 
 %INSTALLDATE%
-1796470263
+1796699220
 
 %PACKAGER%
-CI (https://github.com/msys2/msys2-autobuild/actions/runs/47107213413/job/144256103629)
+CI (https://github.com/msys2/msys2-autobuild/actions/runs/47788408512/job/146524299965)
 
 %SIZE%
 486308

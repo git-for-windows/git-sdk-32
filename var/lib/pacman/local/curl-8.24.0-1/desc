@@ -2,7 +2,7 @@
 curl
 
 %VERSION%
-8.23.0-1
+8.24.0-1
 
 %BASE%
 curl
@@ -17,16 +17,16 @@ https://curl.se/
 i686
 
 %BUILDDATE%
-1792079263
+1796852258
 
 %INSTALLDATE%
-1792083377
+1796872022
 
 %PACKAGER%
 Johannes Schindelin <johannes.schindelin@gmx.de>
 
 %SIZE%
-1075223
+1080249
 
 %REASON%
 1

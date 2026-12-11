@@ -2,7 +2,7 @@
 mingw-w64-i686-gmp
 
 %VERSION%
-6.3.0-2
+6.3.0-3
 
 %BASE%
 mingw-w64-gmp
@@ -17,24 +17,30 @@ https://gmplib.org/
 any
 
 %BUILDDATE%
-1694763732
+1796836289
 
 %INSTALLDATE%
-1694920364
+1796958467
 
 %PACKAGER%
-CI (msys2/msys2-autobuild/0852421d/6195286796)
+CI (https://github.com/msys2/msys2-autobuild/actions/runs/48358176152/job/148497093720)
 
 %SIZE%
-2735762
+2666482
 
 %REASON%
 1
 
 %LICENSE%
-LGPL3
-GPL
+spdx:LGPL-3.0-or-later AND GPL-2.0-or-later
 
 %VALIDATION%
+sha256
 pgp
+
+%DEPENDS%
+mingw-w64-i686-cc-libs
+
+%XDATA%
+pkgtype=pkg
 

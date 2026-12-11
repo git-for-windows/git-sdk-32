@@ -2,7 +2,7 @@
 mingw-w64-i686-zlib
 
 %VERSION%
-1.4-2
+1.4-3
 
 %BASE%
 mingw-w64-zlib
@@ -17,16 +17,16 @@ https://www.zlib.net/
 any
 
 %BUILDDATE%
-1794059710
+1796845759
 
 %INSTALLDATE%
-1794131489
+1796958467
 
 %PACKAGER%
-CI (https://github.com/msys2/msys2-autobuild/actions/runs/42379051368/job/128422596922)
+CI (https://github.com/msys2/msys2-autobuild/actions/runs/48390073725/job/148611166910)
 
 %SIZE%
-1907988
+1903298
 
 %REASON%
 1

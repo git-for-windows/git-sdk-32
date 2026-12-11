@@ -2,7 +2,7 @@
 mingw-w64-i686-sqlite
 
 %VERSION%
-3.54.1-2
+3.55.0-1
 
 %BASE%
 mingw-w64-sqlite
@@ -17,16 +17,16 @@ https://www.sqlite.org/
 any
 
 %BUILDDATE%
-1793721086
+1796760123
 
 %INSTALLDATE%
-1793788014
+1796958467
 
 %PACKAGER%
-CI (https://github.com/msys2/msys2-autobuild/actions/runs/41667864898/job/126027970986)
+CI (https://github.com/msys2/msys2-autobuild/actions/runs/48148102883/job/147767502530)
 
 %SIZE%
-23359569
+23737988
 
 %REASON%
 1
@@ -49,7 +49,7 @@ mingw-w64-i686-zlib
 mingw-w64-i686-sqlite3
 
 %PROVIDES%
-mingw-w64-i686-sqlite3=3.54.1
+mingw-w64-i686-sqlite3=3.55.0
 
 %XDATA%
 pkgtype=pkg

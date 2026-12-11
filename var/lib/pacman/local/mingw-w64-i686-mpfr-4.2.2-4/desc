@@ -2,7 +2,7 @@
 mingw-w64-i686-mpfr
 
 %VERSION%
-4.2.2-3
+4.2.2-4
 
 %BASE%
 mingw-w64-mpfr
@@ -17,16 +17,16 @@ https://www.mpfr.org
 any
 
 %BUILDDATE%
-1778326298
+1796840956
 
 %INSTALLDATE%
-1778566425
+1796958467
 
 %PACKAGER%
-CI (msys2/msys2-autobuild/actions/runs/25596580255/job/75143438366)
+CI (https://github.com/msys2/msys2-autobuild/actions/runs/48374136285/job/148554158729)
 
 %SIZE%
-2428952
+2382805
 
 %REASON%
 1

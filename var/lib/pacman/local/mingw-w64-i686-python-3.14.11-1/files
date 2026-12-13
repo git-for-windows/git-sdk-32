@@ -1912,7 +1912,7 @@ mingw32/lib/python3.14/ensurepip/__pycache__/_uninstall.cpython-314.opt-1.pyc
 mingw32/lib/python3.14/ensurepip/__pycache__/_uninstall.cpython-314.opt-2.pyc
 mingw32/lib/python3.14/ensurepip/__pycache__/_uninstall.cpython-314.pyc
 mingw32/lib/python3.14/ensurepip/_bundled/
-mingw32/lib/python3.14/ensurepip/_bundled/pip-26.2.2-py3-none-any.whl
+mingw32/lib/python3.14/ensurepip/_bundled/pip-26.3-py3-none-any.whl
 mingw32/lib/python3.14/ensurepip/_uninstall.py
 mingw32/lib/python3.14/enum.py
 mingw32/lib/python3.14/EXTERNALLY-MANAGED
@@ -4738,6 +4738,9 @@ mingw32/lib/python3.14/test/libregrtest/__pycache__/setup.cpython-314.pyc
 mingw32/lib/python3.14/test/libregrtest/__pycache__/single.cpython-314.opt-1.pyc
 mingw32/lib/python3.14/test/libregrtest/__pycache__/single.cpython-314.opt-2.pyc
 mingw32/lib/python3.14/test/libregrtest/__pycache__/single.cpython-314.pyc
+mingw32/lib/python3.14/test/libregrtest/__pycache__/skipped.cpython-314.opt-1.pyc
+mingw32/lib/python3.14/test/libregrtest/__pycache__/skipped.cpython-314.opt-2.pyc
+mingw32/lib/python3.14/test/libregrtest/__pycache__/skipped.cpython-314.pyc
 mingw32/lib/python3.14/test/libregrtest/__pycache__/testresult.cpython-314.opt-1.pyc
 mingw32/lib/python3.14/test/libregrtest/__pycache__/testresult.cpython-314.opt-2.pyc
 mingw32/lib/python3.14/test/libregrtest/__pycache__/testresult.cpython-314.pyc
@@ -4769,6 +4772,7 @@ mingw32/lib/python3.14/test/libregrtest/runtests.py
 mingw32/lib/python3.14/test/libregrtest/save_env.py
 mingw32/lib/python3.14/test/libregrtest/setup.py
 mingw32/lib/python3.14/test/libregrtest/single.py
+mingw32/lib/python3.14/test/libregrtest/skipped.py
 mingw32/lib/python3.14/test/libregrtest/testresult.py
 mingw32/lib/python3.14/test/libregrtest/tsan.py
 mingw32/lib/python3.14/test/libregrtest/utils.py
@@ -6093,6 +6097,9 @@ mingw32/lib/python3.14/test/test_free_threading/__pycache__/test_os.cpython-314.
 mingw32/lib/python3.14/test/test_free_threading/__pycache__/test_pickle.cpython-314.opt-1.pyc
 mingw32/lib/python3.14/test/test_free_threading/__pycache__/test_pickle.cpython-314.opt-2.pyc
 mingw32/lib/python3.14/test/test_free_threading/__pycache__/test_pickle.cpython-314.pyc
+mingw32/lib/python3.14/test/test_free_threading/__pycache__/test_qsbr.cpython-314.opt-1.pyc
+mingw32/lib/python3.14/test/test_free_threading/__pycache__/test_qsbr.cpython-314.opt-2.pyc
+mingw32/lib/python3.14/test/test_free_threading/__pycache__/test_qsbr.cpython-314.pyc
 mingw32/lib/python3.14/test/test_free_threading/__pycache__/test_races.cpython-314.opt-1.pyc
 mingw32/lib/python3.14/test/test_free_threading/__pycache__/test_races.cpython-314.opt-2.pyc
 mingw32/lib/python3.14/test/test_free_threading/__pycache__/test_races.cpython-314.pyc
@@ -6173,6 +6180,7 @@ mingw32/lib/python3.14/test/test_free_threading/test_mmap.py
 mingw32/lib/python3.14/test/test_free_threading/test_monitoring.py
 mingw32/lib/python3.14/test/test_free_threading/test_os.py
 mingw32/lib/python3.14/test/test_free_threading/test_pickle.py
+mingw32/lib/python3.14/test/test_free_threading/test_qsbr.py
 mingw32/lib/python3.14/test/test_free_threading/test_races.py
 mingw32/lib/python3.14/test/test_free_threading/test_re.py
 mingw32/lib/python3.14/test/test_free_threading/test_resource.py
@@ -8253,7 +8261,7 @@ mingw32/lib/python3.14/test/typinganndata/partialexecution/__pycache__/b.cpython
 mingw32/lib/python3.14/test/typinganndata/partialexecution/a.py
 mingw32/lib/python3.14/test/typinganndata/partialexecution/b.py
 mingw32/lib/python3.14/test/wheeldata/
-mingw32/lib/python3.14/test/wheeldata/setuptools-79.0.1-py3-none-any.whl
+mingw32/lib/python3.14/test/wheeldata/setuptools-84.2.1-py3-none-any.whl
 mingw32/lib/python3.14/test/win_console_handler.py
 mingw32/lib/python3.14/test/xmltestdata/
 mingw32/lib/python3.14/test/xmltestdata/c14n-20/

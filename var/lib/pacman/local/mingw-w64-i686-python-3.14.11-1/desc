@@ -2,7 +2,7 @@
 mingw-w64-i686-python
 
 %VERSION%
-3.14.10-4
+3.14.11-1
 
 %BASE%
 mingw-w64-python
@@ -17,16 +17,16 @@ https://www.python.org/
 any
 
 %BUILDDATE%
-1794748781
+1797034009
 
 %INSTALLDATE%
-1794825468
+1797131241
 
 %PACKAGER%
-CI (https://github.com/msys2/msys2-autobuild/actions/runs/43716114015/job/132817904375)
+CI (https://github.com/msys2/msys2-autobuild/actions/runs/48903101398/job/150398926217)
 
 %SIZE%
-228774147
+230157047
 
 %REASON%
 1

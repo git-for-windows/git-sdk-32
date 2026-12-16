@@ -2,7 +2,7 @@
 mingw-w64-i686-pcre2
 
 %VERSION%
-10.49-2
+10.50-2
 
 %BASE%
 mingw-w64-pcre2
@@ -17,16 +17,16 @@ https://pcre.org/
 any
 
 %BUILDDATE%
-1794384208
+1797366518
 
 %INSTALLDATE%
-1794392410
+1797390339
 
 %PACKAGER%
-CI (https://github.com/msys2/msys2-autobuild/actions/runs/42983842377/job/130400258776)
+CI (https://github.com/msys2/msys2-autobuild/actions/runs/49639652452/job/152882792969)
 
 %SIZE%
-7433334
+8706153
 
 %LICENSE%
 spdx:BSD-3-Clause
